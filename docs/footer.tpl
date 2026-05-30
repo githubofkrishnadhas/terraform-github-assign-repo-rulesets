@@ -1,6 +1,6 @@
 ## Contributing
 
-To modify the documentation, Please submit a PR on [GitHub](https://github.com/devwithkrishna/{REPO_NAME}/pulls).
+To modify the documentation, Please submit a PR on [GitHub](https://github.com/devwithkrishna/terraform-github-assign-repo-rulesets/pulls).
 
 <!-- Macro: :footer:
      Template: ac:box
